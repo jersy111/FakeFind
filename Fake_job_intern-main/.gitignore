@@ -1,0 +1,17 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+*.log
+
+# Temp files
+temp/
+*.jpg
+*.png
+*.jpeg
+
+# Node
+frontend/node_modules/
+
+# OS
+.DS_Store

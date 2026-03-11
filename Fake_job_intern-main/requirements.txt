@@ -1,0 +1,13 @@
+fastapi
+uvicorn
+easyocr
+python-whois
+requests
+beautifulsoup4
+pandas
+python-multipart
+scikit-learn
+tldextract
+dnspython
+joblib
+opencv-python
